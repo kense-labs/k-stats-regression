@@ -1,6 +1,6 @@
 # k-stats-regression
 
-K1646 · 线性回归 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1646 · 线性回归 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 普通最小二乘（OLS）一元线性回归拟合，计算斜率、截距与决定系数 R^2，拒绝零方差自变量。
 
@@ -11,7 +11,7 @@ K1646 · 线性回归 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_regression;`：
 
 ```sh
-k add kense-labs/k-stats-regression --version "^0.1.0"
+k add kense-labs/k-stats-regression --version "^0.1.1"
 k lock
 k audit
 ```
