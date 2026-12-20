@@ -2,7 +2,7 @@ namespace stats_regression;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_regression_core;
 
 struct LineFit {
     ok:        bool = false,
@@ -24,8 +24,8 @@ fn fit_line(xs: const f64[:], ys: const f64[:]) -> LineFit {
     if n < 2 || ys.len != n {
         return LineFit { ok: false, rc: 1, .. };
     }
-    let mx = core::mean_vec(xs, n);
-    let my = core::mean_vec(ys, n);
+    let mx = stats_regression_core::mean_vec(xs, n);
+    let my = stats_regression_core::mean_vec(ys, n);
     var sxx = 0.0;
     var sxy = 0.0;
     var syy = 0.0;

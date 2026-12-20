@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_regression_core;
 
 import std;
 
