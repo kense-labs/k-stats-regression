@@ -13,13 +13,13 @@ struct LineFit {
     r2:        f64  = 0.0,
 }
 
-fn regression_diagnostic(rc: i64) -> const u8[:] {
+inline fn regression_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 2 matching pairs"; }
     return "zero variance in predictor x";
 }
 
-fn fit_line(xs: const f64[:], ys: const f64[:]) -> LineFit {
+inline fn fit_line(xs: const f64[:], ys: const f64[:]) -> LineFit {
     let n = xs.len;
     if n < 2 || ys.len != n {
         return LineFit { ok: false, rc: 1, .. };
